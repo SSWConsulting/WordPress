@@ -4,6 +4,12 @@ This repository tracks bugs, content changes, maintenance work, and improvement 
 
 No application source code lives here. Use this repository as the public GitHub Issues backlog for WordPress properties that do not already have a dedicated backlog.
 
+## GitHub Project
+
+Use the SSW GitHub Scrum project for sprint planning, estimates, priority, and status:
+
+- https://github.com/orgs/SSWConsulting/projects/93
+
 ## Issue Templates
 
 Use the issue templates when creating work manually. For screen-recorded issues, use YakShaver and route the item to this backlog.
@@ -30,4 +36,6 @@ SSW staff should keep the site labels aligned with the WordPress properties list
 
 - https://www.ssw.com.au/rules/github-issue-templates
 - https://www.ssw.com.au/rules/labels-in-github
+- https://www.ssw.com.au/rules/scrum-in-github
+- https://www.ssw.com.au/rules/github-scrum-workflow
 - https://www.ssw.com.au/rules/rules-to-better-wordpress
