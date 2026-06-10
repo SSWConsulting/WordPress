@@ -26,11 +26,6 @@
 			"color": "BABABA"
 		},
 		{
-			"name": "Type: Video",
-			"description": "Upload video to YouTube channel",
-			"color": "333333"
-		},
-		{
 			"name": "Area: Backend",
 			"description": "Relates to backend development e.g. API, Database etc",
 			"color": "5319E7"
@@ -44,6 +39,16 @@
 			"name": "Good First Issue",
 			"description": "Great for a developer just starting out on this project",
 			"color": "7057ff"
+		},
+		{
+			"name": "YakShaver",
+			"description": "Created or routed through YakShaver",
+			"color": "ededed"
+		},
+		{
+			"name": "Needs Refinement",
+			"description": "Needs review before being worked on",
+			"color": "ededed"
 		}
 	]
 }

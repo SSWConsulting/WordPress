@@ -1,24 +1,33 @@
-# Overview 
-This template provides users with a default set of issue templates and labels to work with.
+# SSW WordPress Backlog
 
-1. Create a new GitHub project to track the work using the [\[TEMPLATE\] GitHub Scrum](https://github.com/orgs/SSWConsulting/projects/42/views/1)
+This repository tracks bugs, content changes, maintenance work, and improvement ideas for SSW-owned WordPress sites.
+
+No application source code lives here. Use this repository as the public GitHub Issues backlog for WordPress properties that do not already have a dedicated backlog.
 
 ## Issue Templates
 
-To see the reasoning behind these issue templates see the rule:
-https://www.ssw.com.au/rules/github-issue-templates
+Use the issue templates when creating work manually. For screen-recorded issues, use YakShaver and route the item to this backlog.
+
+When triaging an issue:
+
+1. Add the relevant `Site: <hostname>` label when the affected site is known.
+2. Keep one `Type:` label, for example `Type: Bug`, `Type: Feature`, `Type: Documentation`, `Type: DevOps`, or `Type: Refactor`.
+3. Remove `Needs Refinement` once the issue is clear enough to action.
+
+Do not include credentials, WordPress admin secrets, private customer data, or other sensitive information in public issues.
 
 ## Labels
 
-To see the reasoning behind these labels refer to the rule: 
-https://www.ssw.com.au/rules/labels-in-github
+This repo uses the standard SSW GitHub labels plus:
 
-To add the default labels to your repo use Labeler. See Luke Parker's repo for instructions on how to set it up https://github.com/Hona/LabelTemplateRepository#readme
+- `YakShaver` - Created or routed through YakShaver
+- `Needs Refinement` - Needs review before being worked on
+- `Site: <hostname>` - Identifies the affected WordPress site
 
-## Maintainers
-Talk to these people about changes to this repo.
+SSW staff should keep the site labels aligned with the WordPress properties list on the internal projects page.
 
-- [Matt Wicks](https://ssw.com.au/people/matt-wicks/)
-- [Piers Sinclair](https://ssw.com.au/people/piers-sinclair/)
-- [Gordon Beeming](https://ssw.com.au/people/gordon-beeming/)
-- [Brady Stroud]([url](https://ssw.com.au/people/brady-stroud/))
+## Related Rules
+
+- https://www.ssw.com.au/rules/github-issue-templates
+- https://www.ssw.com.au/rules/labels-in-github
+- https://www.ssw.com.au/rules/rules-to-better-wordpress
